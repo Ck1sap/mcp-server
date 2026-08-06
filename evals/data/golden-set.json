@@ -1,0 +1,89 @@
+{
+  "golden_set": "cap-golden-v3",
+  "description": "Frozen golden set for CAP MCP search_docs retrieval eval. Relevance ('relevant_doc_ids') is authored ONCE by a human and stored here; never recomputed at eval time. IDs are the deterministic 'Source:' URL parsed from each chunk's first line (which already carries the #section anchor; see evals/lib/ids.js). Ranking of retrieved docs comes from the embedding retriever, but identity/matching is pure string parsing. Labels favour canonical reference/guide pages over release-notes where a canonical page exists. If a re-index changes a page's URL, the id changes and the runner's pre-flight check flags it.",
+  "questions": [
+    {
+      "id": "capire-1",
+      "question": "How to define key fields of domain entities?",
+      "relevant_doc_ids": [
+        "https://cap.cloud.sap/docs/guides/domain/#primary-keys",
+        "https://cap.cloud.sap/docs/guides/databases/cdl-to-ddl#primary-key-constraints",
+        "https://cap.cloud.sap/docs/cds/cdl#entity-definitions"
+      ]
+    },
+    {
+      "id": "capire-2",
+      "question": "How to model relationships between entities in cds files?",
+      "relevant_doc_ids": [
+        "https://cap.cloud.sap/docs/guides/domain#associations",
+        "https://cap.cloud.sap/docs/cds/cdl#associations"
+      ]
+    },
+    {
+      "id": "capire-3",
+      "question": "Query field values of nested children",
+      "relevant_doc_ids": [
+        "https://cap.cloud.sap/docs/guides/services/served-ootb#deep-reads-and-writes",
+        "https://cap.cloud.sap/docs/cds/cxl#path-navigation"
+      ]
+    },
+    {
+      "id": "capire-4",
+      "question": "How do I register a before handler in CAP Node.js to validate incoming request data before the on handler runs?",
+      "relevant_doc_ids": [
+        "https://cap.cloud.sap/docs/node.js/core-services#srv-before-request",
+        "https://cap.cloud.sap/docs/guides/services/custom-code#hooks-on-before-after"
+      ]
+    },
+    {
+      "id": "capire-5",
+      "question": "What is the difference between on, before, and after event handlers in CAP Node.js?",
+      "relevant_doc_ids": [
+        "https://cap.cloud.sap/docs/node.js/core-services#srv-on-before-after",
+        "https://cap.cloud.sap/docs/guides/services/custom-code#hooks-on-before-after"
+      ]
+    },
+    {
+      "id": "capire-6",
+      "question": "How do I define a calculated element in CDS?",
+      "relevant_doc_ids": [
+        "https://cap.cloud.sap/docs/cds/cql#exists-predicate",
+        "https://cap.cloud.sap/docs/cds/cdl#calculated-elements",
+        "https://cap.cloud.sap/docs/guides/databases/performance#case-statement"
+      ]
+    },
+    {
+      "id": "capire-7",
+      "question": "How do I query for Authors that have Books with a specific stock level in CAP?",
+      "relevant_doc_ids": [
+        "https://cap.cloud.sap/docs/cds/cxl#exists-infix-filter",
+        "https://cap.cloud.sap/docs/cds/cxl#in-exists-predicates"
+      ]
+    },
+    {
+      "id": "capire-8",
+      "question": "What type should I use for a currency field in my CDS entity?",
+      "relevant_doc_ids": [
+        "https://cap.cloud.sap/docs/cds/types",
+        "https://cap.cloud.sap/docs/cds/common#code-types"
+      ]
+    },
+    {
+      "id": "capire-9",
+      "question": "How do I configure messaging in my CAP Node.js application?",
+      "relevant_doc_ids": [
+        "https://cap.cloud.sap/docs/node.js/messaging#configuring-message-brokers",
+        "https://cap.cloud.sap/docs/guides/events/event-queues#by-configuration"
+      ]
+    },
+    {
+      "id": "capire-10",
+      "question": "What is the difference between IAS and XSUAA authentication in CAP and how do I set it up?",
+      "relevant_doc_ids": [
+        "https://cap.cloud.sap/docs/node.js/authentication#ias",
+        "https://cap.cloud.sap/docs/node.js/authentication#xsuaa",
+        "https://cap.cloud.sap/docs/guides/security/remote-authentication#ias-app-2-app"
+      ]
+    }
+  ]
+}

@@ -24,7 +24,10 @@
   },
   "scripts": {
     "test": "node --test --test-concurrency=1",
-    "lint": "npx eslint ."
+    "lint": "npx eslint .",
+    "evals": "node evals/bin/eval.js",
+    "evals:compare": "node evals/bin/compare.js",
+    "evals:test": "node --test --test-concurrency=1 evals/tests/unit/*.test.js"
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.29.0",
